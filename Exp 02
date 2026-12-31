@@ -1,0 +1,17 @@
+import numpy as np
+
+# Sales data for 3 products
+sales_data = np.array([
+    [100, 150, 200],
+    [250, 300, 350],
+    [400, 450, 500]
+])
+
+print("Sales Data:")
+print(sales_data)
+
+# Calculate average price
+average_price = np.mean(sales_data)
+
+print("\nAverage Price of All Products:",
+      average_price)
