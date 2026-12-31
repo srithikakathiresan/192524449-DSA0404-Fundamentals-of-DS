@@ -1,0 +1,24 @@
+import numpy as np
+
+# House data: Bedrooms, Square Feet, Sale Price
+house_data = np.array([
+    [2, 1200, 200000],
+    [3, 1500, 250000],
+    [5, 2200, 400000],
+    [4, 1800, 300000],
+    [6, 2500, 500000],
+    [5, 2100, 450000]
+])
+
+# Select houses with more than 4 bedrooms
+selected_houses = house_data[house_data[:, 0] > 4]
+
+# Calculate average sale price
+if len(selected_houses) > 0:
+    average_price = np.mean(selected_houses[:, 2])
+    print("Houses with more than 4 bedrooms:")
+    print(selected_houses)
+
+    print("\nAverage Sale Price:", average_price)
+else:
+    print("No houses found with more than 4 bedrooms.")
